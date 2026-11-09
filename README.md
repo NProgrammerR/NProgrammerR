@@ -26,6 +26,7 @@ Second-year **embedded engineering** student at **Turku University of Applied Sc
 ## Public projects
 
 - ⚡ [**EnergyMonitoring**](https://github.com/NProgrammerR/EnergyMonitoring): a Python prototype that analyses and visualises the energy consumption of industrial welding machines, with a focus on finding idle-time savings.
+- 📡 [**SinceAI-Traficom**](https://github.com/Wilperi22/SinceAI-Traficom): a team project for the Since AI Hackathon 2026 (Traficom challenge, "Saving Earth from Space Interferers Using Radio Frequencies"). It is an ETL pipeline that screens each new ITU IFIC release for radio interference cases affecting Finland and produces an expert-reviewable report with draft correspondence. The repo is hosted on a teammate's account.
 - 🕹️ [**platformer**](https://github.com/NProgrammerR/platformer): a 2D platformer made with Godot.
 
 Most of my other work, such as coursework and experiments, lives in private repositories.
