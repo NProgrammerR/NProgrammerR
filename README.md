@@ -1,6 +1,6 @@
 # Hi, I'm @NProgrammerR 👋
 
-Second-year **embedded engineering** student at **Turku University of Applied Sciences (TAMK)** in Finland. I like building things that sit close to the hardware, from microcontroller firmware to the small tools and scripts that make it easier to work with.
+Second-year **embedded engineering** student at **Turku University of Applied Sciences** in Finland. I like building things that sit close to the hardware, from microcontroller firmware to the small tools and scripts that make it easier to work with.
 
 ## What I'm into
 
